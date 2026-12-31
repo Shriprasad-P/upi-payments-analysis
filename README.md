@@ -4,6 +4,8 @@ An analysis of PhonePe's public data: **40.4 billion payments** in July to Septe
 
 **Tools:** SQL (SQLite), Python, pandas, Excel, pytest
 
+**[Open the interactive Tableau dashboard](https://public.tableau.com/app/profile/shriprasad.patil/viz/UPIusagegapbystatePhonePePulse/SixstatesholdmostofUPIsusagegaponPhonePe)**
+
 ## The answer
 
 **Get existing users in six states to pay more often. Signing up more merchants is not enough on its own.**
